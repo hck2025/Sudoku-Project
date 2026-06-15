@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <Button
+        android:id="@+id/titleButton"
+        android:layout_width="386dp"
+        android:layout_height="57dp"
+        android:text="Sudoku"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="@+id/resetButton"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.64"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.043" />
+
+    <RadioGroup
+        android:id="@+id/difficultyRadioGroup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@+id/tableLayout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.497"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/titleButton">
+
+        <RadioButton
+            android:id="@+id/rbHigh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:text="상" />
+
+        <RadioButton
+            android:id="@+id/rbMedium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            android:checked="true"
+            android:text="중" />
+
+        <RadioButton
+            android:id="@+id/rbLow"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="하" />
+    </RadioGroup>
+
+    <TableLayout
+        android:id="@+id/tableLayout"
+        android:layout_width="410dp"
+        android:layout_height="440dp"
+        android:layout_marginBottom="8dp"
+        android:background="#000000"
+        android:stretchColumns="*"
+        app:layout_constraintBottom_toTopOf="@+id/resetButton"
+        app:layout_constraintDimensionRatio="H,1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.707" />
+
+    <TableLayout
+        android:id="@+id/numPadTable"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:elevation="10dp"
+        android:padding="16dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="@+id/tableLayout"
+        app:layout_constraintEnd_toEndOf="@+id/tableLayout"
+        app:layout_constraintStart_toStartOf="@+id/tableLayout"
+        app:layout_constraintTop_toTopOf="@+id/tableLayout">
+
+        <TableRow>
+            <Button android:id="@+id/num1" android:text="1" android:textSize="20sp" />
+            <Button android:id="@+id/num2" android:text="2" android:textSize="20sp" />
+            <Button android:id="@+id/num3" android:text="3" android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/num4" android:text="4" android:textSize="20sp" />
+            <Button android:id="@+id/num5" android:text="5" android:textSize="20sp" />
+            <Button android:id="@+id/num6" android:text="6" android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow>
+            <Button android:id="@+id/num7" android:text="7" android:textSize="20sp" />
+            <Button android:id="@+id/num8" android:text="8" android:textSize="20sp" />
+            <Button android:id="@+id/num9" android:text="9" android:textSize="20sp" />
+        </TableRow>
+
+        <TableRow>
+            <View android:layout_width="0dp" android:layout_height="0dp" />
+            <Button android:id="@+id/numCancel" android:text="CANCEL" android:textSize="14sp"/>
+            <Button android:id="@+id/numDel" android:text="DEL" android:textSize="14sp"/>
+        </TableRow>
+    </TableLayout>
+
+    <Button
+        android:id="@+id/resetButton"
+        android:layout_width="402dp"
+        android:layout_height="62dp"
+        android:layout_marginBottom="16dp"
+        android:text="RESET"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

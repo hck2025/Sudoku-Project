@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:stretchColumns="*">
+
+    <TableRow>
+        <TextView android:id="@+id/textViewMemo1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+        <TextView android:id="@+id/textViewMemo2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+        <TextView android:id="@+id/textViewMemo3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView android:id="@+id/textViewMemo4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+        <TextView android:id="@+id/textViewMemo5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+        <TextView android:id="@+id/textViewMemo6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+    </TableRow>
+
+    <TableRow>
+        <TextView android:id="@+id/textViewMemo7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+        <TextView android:id="@+id/textViewMemo8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+        <TextView android:id="@+id/textViewMemo9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:textSize="10sp" android:textColor="#000000"/>
+    </TableRow>
+</TableLayout>

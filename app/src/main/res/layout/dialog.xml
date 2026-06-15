@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:padding="16dp"
+    android:gravity="center_horizontal">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Memo"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="10dp"/>
+
+    <TableLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TableRow>
+            <ToggleButton android:id="@+id/tbtn1" android:textOn="1" android:textOff="1" android:text="1"/>
+            <ToggleButton android:id="@+id/tbtn2" android:textOn="2" android:textOff="2" android:text="2"/>
+            <ToggleButton android:id="@+id/tbtn3" android:textOn="3" android:textOff="3" android:text="3"/>
+        </TableRow>
+        <TableRow>
+            <ToggleButton android:id="@+id/tbtn4" android:textOn="4" android:textOff="4" android:text="4"/>
+            <ToggleButton android:id="@+id/tbtn5" android:textOn="5" android:textOff="5" android:text="5"/>
+            <ToggleButton android:id="@+id/tbtn6" android:textOn="6" android:textOff="6" android:text="6"/>
+        </TableRow>
+        <TableRow>
+            <ToggleButton android:id="@+id/tbtn7" android:textOn="7" android:textOff="7" android:text="7"/>
+            <ToggleButton android:id="@+id/tbtn8" android:textOn="8" android:textOff="8" android:text="8"/>
+            <ToggleButton android:id="@+id/tbtn9" android:textOn="9" android:textOff="9" android:text="9"/>
+        </TableRow>
+    </TableLayout>
+
+    <Button
+        android:id="@+id/btnDelete"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="DELETE"
+        android:layout_marginTop="10dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="2">
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="CANCEL"/>
+        <Button
+            android:id="@+id/btnOk"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:text="OK"/>
+    </LinearLayout>
+
+</LinearLayout>
